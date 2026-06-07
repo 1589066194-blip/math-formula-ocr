@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+uploads/
+*.onnx
+*.pth
+model/
+checkpoints/
+.DS_Store
